@@ -140,13 +140,9 @@ Built a sales dashboard with a custom date-range filter so users could explore h
 
 ## 🌍 Beyond Tech
 
-I’m passionate about:
-
-- Women in Tech advocacy
-
-• Knowledge sharing through content & videos
-
-• Bridging data with real-world decision-making
+- **Technical speaking & teaching.** I speak at community events and teach technical workshops as an individual and with organisations like Microsoft; I led a session for Tech Masters Union, and taught learners through NGOs.
+- **Community leadership & mentorship.** As a Microsoft Learn Student Ambassador, I helped lead student groups. Across my community work, I’ve delivered 15+ technical sessions, mentored over 1,000 students, and supported women in tech.
+- **Hackathon judging.** I regularly judge online and in-person hackathons, reviewing code, demos, and deployments to give teams feedback on technical execution, usability, and how well their solution addresses the problem.
 
 ---
 
