@@ -146,15 +146,14 @@ I’m passionate about:
 
 • Knowledge sharing through content & videos
 
-• Bridging data with real-world decision making
+• Bridging data with real-world decision-making
 
 ---
 
 ## 🌐 Connect With Me
 
-![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)
-
-[GitHub](https://img.shields.io/badge/GitHub-000000?logo=github&logoColor=white)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aadyaa-srivastava-a722a1184/) &emsp;
+[![X (Twitter)](https://img.shields.io/badge/X%20%28Twitter%29-%23000000.svg?logo=x&logoColor=white)](https://x.com/Aadyaasrivasta1)
 
 ---
 
