@@ -1,5 +1,3 @@
-# GitHub README
-
 <h1 align="center">Hi, I'm Aadyaa 👋</h1>
 
 <p align="center">
