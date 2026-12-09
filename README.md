@@ -86,7 +86,7 @@ Git • GitHub • Jira
 
 ---
 
-## 📈 Featured Projects
+<!-- ## 📈 Featured Projects
 
 ### 📊 Sales & Revenue Insights Dashboard
 
@@ -100,7 +100,27 @@ End-to-end business analytics project using Python to uncover growth patterns an
 
 OCR system for Devanagari script with **85%+ accuracy**, used by **1000+ users**.
 
-**Tech:** Machine Learning • NLP • Web Development
+**Tech:** Machine Learning • NLP • Web Development -->
+
+## 📈 Featured Projects
+
+### [Hyderabad OpenStreetMap Data Quality Audit](https://github.com/aadyaasrivastava18/osm-hyderabad-data-quality)
+
+Audited map listings across six categories in Hyderabad to measure how often key details were missing, flag possible duplicates, and track time since the last edit. Among the hospital listings analyzed, 96.0% included a name, but only 33.7% included a phone number.
+
+**Built with** Python, pandas, Matplotlib, and the Overpass API.
+
+### [Hindi OCR — Text Extraction and Read-Aloud](https://github.com/aadyaasrivastava18/Hindi-OCR)
+
+Built a web app that extracts Hindi text from uploaded images and highlights each detected region so users can check the transcription against the original. Users can download the text as a Word document or PDF, or listen to it in Hindi.
+
+**Built with** Python, Flask, EasyOCR, OpenCV, and gTTS.
+
+<!--
+### Sales Trend Dashboard
+
+Built a sales dashboard with a custom date-range filter so users could explore how sales changed over a week, a month, a year, or another period of interest. Designed to support planning for the next business year.
+-->
 
 ---
 
